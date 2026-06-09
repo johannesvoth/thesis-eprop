@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Secrets / local env
+.env
+.env.*
+
+# Training artefacts (large, regenerable)
+runs/
+checkpoints/
+videos/
+exported/
+exported_full/
+*.pt
+*.pth
+events.out.tfevents.*
+nohup.out
+train.out
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Jupyter
+.ipynb_checkpoints/
